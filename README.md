@@ -12,7 +12,7 @@ Tenho experiência de estágio em Front-End, com Next.js e Tailwind CSS. Atualme
 
 **Back-End e linguagens**
 
-<img src="https://skillicons.dev/icons?i=nodejs,postgres,java,c" alt="Node.js, PostgreSQL, Java e C" />
+<img src="https://skillicons.dev/icons?i=nodejs,postgres,java" alt="Node.js, PostgreSQL, Java e C" />
 
 **Ferramentas**
 
