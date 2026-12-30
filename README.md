@@ -1,18 +1,25 @@
 # Cícero Isaac
 
-Computer Science @ UFCA
+**Desenvolvedor Full Stack em formação** | Ciência da Computação na UFCA
 
-Building software with React, Next.js and Node.js.
+Tenho experiência de estágio em Front-End, com Next.js e Tailwind CSS. Atualmente, estudo Back-End com Node.js, PostgreSQL e Java.
 
-## ⚡ Skills
+## Tecnologias
 
-<p>
- <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,mysql,tailwind,firebase,figma" />
-</p>
+**Front-End**
 
-### Contact: 📫
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" alt="React, Next.js, TypeScript, JavaScript e Tailwind CSS" />
 
-<a href = "mailto:ciceroisaacsc@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://instagram.com/isaacsz_7" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  
- 
+**Back-End**
+
+<img src="https://skillicons.dev/icons?i=nodejs,postgres,java,mysql,firebase" alt="Node.js, PostgreSQL, Java, MySQL e Firebase" />
+
+**Ferramentas**
+
+<img src="https://skillicons.dev/icons?i=git,github,figma,ps,ai" alt="Git, GitHub, Figma, Adobe Photoshop e Adobe Illustrator" />
+
+## Contato
+
+<a href="https://www.linkedin.com/in/isaac-sousa-a57b7a259"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+<a href="mailto:ciceroisaacsc@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
+<a href="https://instagram.com/isaacsz_7"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
